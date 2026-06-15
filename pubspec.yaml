@@ -1,0 +1,12 @@
+name: smartplay_server
+description: Backend sederhana untuk SmartPlay
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  crypto: ^3.0.3
+  mongo_dart: ^0.10.3
+  shelf: ^1.4.1
+  shelf_router: ^1.1.4

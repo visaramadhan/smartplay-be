@@ -1,0 +1,19 @@
+{
+  "name": "smartplay-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend sederhana SmartPlay untuk auth, skor, dan riwayat aktivitas",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "vercel:deploy": "vercel",
+    "vercel:deploy:prod": "vercel --prod"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "mongodb": "^6.18.0"
+  }
+}
